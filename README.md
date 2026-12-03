@@ -21,11 +21,11 @@
 </p>
 
 <p align="center">
-  <a href="https://laam.my.id"><img alt="Portfolio: laam.my.id" src="https://img.shields.io/badge/Portfolio-laam.my.id-0A0A0A?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://luthfiarifin.com"><img alt="Portfolio: luthfiarifin.com" src="https://img.shields.io/badge/Portfolio-luthfiarifin.com-0A0A0A?style=flat-square&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/luthfiarifin/"><img alt="LinkedIn: luthfiarifin" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://twitter.com/luthfiarifin"><img alt="X (Twitter): luthfiarifin" src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
+  <a href="https://twitter.com/luthfi_aar"><img alt="X (Twitter): luthfi_aar" src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
   <a href="https://luthfiarifin.medium.com"><img alt="Medium: luthfiarifin" src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" /></a>
-  <a href="https://www.instagram.com/luthfiarifin/"><img alt="Instagram: luthfiarifin" src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.instagram.com/luthfi.aar/"><img alt="Instagram: luthfi.aar" src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
   <a href="mailto:marifinluthfi@gmail.com"><img alt="Email: marifinluthfi@gmail.com" src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
